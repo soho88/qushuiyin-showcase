@@ -23,7 +23,7 @@
 ## 扫码体验
 
 <p align="center">
-  <img src="体验演示小程序.jpg" width="220" alt="体验演示小程序二维码" />
+  <img src="screenshots/qrcode.jpg" width="220" alt="体验演示小程序二维码" />
 </p>
 
 <p align="center">使用微信扫码即可体验演示版小程序</p>
